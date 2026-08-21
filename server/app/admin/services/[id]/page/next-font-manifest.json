@@ -1,0 +1,11 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/src/app/admin/services/[id]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

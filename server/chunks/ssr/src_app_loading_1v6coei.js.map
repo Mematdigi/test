@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../src/app/loading.js"],"sourcesContent":["export default function Loading() {\n\treturn <div></div>;\n}\n"],"names":["Loading"],"mappings":"wEAAe,SAASA,EACvB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAA,EACT"}

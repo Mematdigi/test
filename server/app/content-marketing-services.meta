@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/content-marketing-services/layout,_N_T_/content-marketing-services/page,_N_T_/content-marketing-services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/content-marketing-services/__PAGE__",
+    "/content-marketing-services",
+    "/_index",
+    "/_head"
+  ]
+}

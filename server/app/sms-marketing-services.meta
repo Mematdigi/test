@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/sms-marketing-services/layout,_N_T_/sms-marketing-services/page,_N_T_/sms-marketing-services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/sms-marketing-services/__PAGE__",
+    "/sms-marketing-services",
+    "/_index",
+    "/_head"
+  ]
+}

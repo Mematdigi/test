@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/e-commerce-website-development/layout,_N_T_/e-commerce-website-development/page,_N_T_/e-commerce-website-development"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/e-commerce-website-development/__PAGE__",
+    "/e-commerce-website-development",
+    "/_index",
+    "/_head"
+  ]
+}

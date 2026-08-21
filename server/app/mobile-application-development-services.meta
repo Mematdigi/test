@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/mobile-application-development-services/layout,_N_T_/mobile-application-development-services/page,_N_T_/mobile-application-development-services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/mobile-application-development-services/__PAGE__",
+    "/mobile-application-development-services",
+    "/_index",
+    "/_head"
+  ]
+}

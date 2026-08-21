@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/2dnersx1m8lkr.js","/_next/static/chunks/0bpx3ay_o5q9o.js"],"ViewportBoundary"]
+3:I[97367,["/_next/static/chunks/2dnersx1m8lkr.js","/_next/static/chunks/0bpx3ay_o5q9o.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AR Development Company in India for Business Growth"}],["$","meta","1",{"name":"description","content":"Grow your business with Memat Digi's AR development services. Build immersive AR apps that engage users, generate leads and increase conversions. "}],["$","link","2",{"rel":"canonical","href":"https://www.mematdigi.com/ar-development-company"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"sTedKTf0YfrqMrhHURaH3"}

@@ -1,0 +1,881 @@
+[
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 930188,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/1-rup4xu9i_zt.js",
+      ".next/static/chunks/3jkshp2ffrdh6.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/services",
+    "firstLoadUncompressedJsBytes": 919074,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2pkdz5tbtfm6a.js",
+      ".next/static/chunks/3jkshp2ffrdh6.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/about-us",
+    "firstLoadUncompressedJsBytes": 915075,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/1xi5w4vm9jhoa.js",
+      ".next/static/chunks/3jkshp2ffrdh6.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/[id]",
+    "firstLoadUncompressedJsBytes": 857506,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/0bs6orim3t28b.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/new",
+    "firstLoadUncompressedJsBytes": 856576,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/44qitpnyjmhrr.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/services/[id]",
+    "firstLoadUncompressedJsBytes": 849838,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/2gubqfjmnqp_8.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/services/new",
+    "firstLoadUncompressedJsBytes": 848823,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/0-e2i6yqergbb.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog",
+    "firstLoadUncompressedJsBytes": 846573,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/3k32y-9eev1_5.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/portfolios",
+    "firstLoadUncompressedJsBytes": 843285,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0mjk9ff0c6xp7.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/enquiries",
+    "firstLoadUncompressedJsBytes": 842325,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/0aded--e207tx.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/media",
+    "firstLoadUncompressedJsBytes": 842175,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/2cxehgv29nd00.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/authors",
+    "firstLoadUncompressedJsBytes": 841408,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/0gdrlcmqq9e73.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/comments",
+    "firstLoadUncompressedJsBytes": 841147,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/0_5y6kffx6mzh.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/blog/categories",
+    "firstLoadUncompressedJsBytes": 840907,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/3rnt-8yv4i45u.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/blogs/[slug]",
+    "firstLoadUncompressedJsBytes": 833946,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2fvcmuxy9o38q.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin",
+    "firstLoadUncompressedJsBytes": 830741,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/0s5h7lpqorhph.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/services",
+    "firstLoadUncompressedJsBytes": 829985,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/01qb9b21meown.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/admin/login",
+    "firstLoadUncompressedJsBytes": 829796,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0au6yzp_mfgqs.js",
+      ".next/static/chunks/29xaph4dfzyw-.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/blogs",
+    "firstLoadUncompressedJsBytes": 828213,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/36mg69mk4fgfj.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/MematService/[slug]",
+    "firstLoadUncompressedJsBytes": 828030,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/3q4kzsc-4uocy.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/services/[id]",
+    "firstLoadUncompressedJsBytes": 825553,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/1ht-v8sr40gp9.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/portfolios/[id]",
+    "firstLoadUncompressedJsBytes": 821288,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/1mneyr8-xp8o1.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/blog-grid",
+    "firstLoadUncompressedJsBytes": 821156,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/27n06t5snm6w3.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/blog-sidebar",
+    "firstLoadUncompressedJsBytes": 821156,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/27n06t5snm6w3.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/3d-animation-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/ar-development-company",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/content-marketing-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/custom-web-development",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/digital-marketing-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/e-commerce-marketing-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/e-commerce-website-development",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/email-marketing-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/it-consulting-company",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/mobile-application-development-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/orm-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/ppc-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/public-relations-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/seo-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/smo-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/sms-marketing-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/video-optimization-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/vr-development-company",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/website-development-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/whatsapp-marketing-services",
+    "firstLoadUncompressedJsBytes": 818876,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/199syzuf2hcub.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/pricing-plan",
+    "firstLoadUncompressedJsBytes": 818043,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0x_jt52gpiuv7.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/contact-us",
+    "firstLoadUncompressedJsBytes": 816365,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2yb-waca3b5ft.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/faq",
+    "firstLoadUncompressedJsBytes": 814039,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/0w9e58i89scj7.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 805002,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/error",
+    "firstLoadUncompressedJsBytes": 805002,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/login",
+    "firstLoadUncompressedJsBytes": 805002,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  },
+  {
+    "route": "/terms-and-conditions",
+    "firstLoadUncompressedJsBytes": 805002,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2dnersx1m8lkr.js",
+      ".next/static/chunks/0bpx3ay_o5q9o.js",
+      ".next/static/chunks/353jhdyl5w4ro.js",
+      ".next/static/chunks/2bs_omw3l25h8.js",
+      ".next/static/chunks/1uzppm7pv1tuk.js",
+      ".next/static/chunks/2g23j38yj7wp0.js",
+      ".next/static/chunks/2r_w5k3b4zrp7.js",
+      ".next/static/chunks/00-jfxzrkfkac.js",
+      ".next/static/chunks/1d0n8lsndk8cb.js",
+      ".next/static/chunks/turbopack-3om7vgfr5cw6r.js"
+    ]
+  }
+]

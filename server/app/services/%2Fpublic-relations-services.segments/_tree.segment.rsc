@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/1xsd-bmgwplnm.css","style"]
+:HL["/_next/static/chunks/13gpjw1qgm7l4.css","style"]
+:HL["/_next/static/chunks/23ze1di_tl0ac.css","style"]
+:HL["/_next/static/chunks/3aoyv97j1n8jn.css","style"]
+:HL["/_next/static/chunks/3v-mgw9k7ialq.css","style"]
+:HL["/_next/static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/logos/memat-logo-white.png","image"]
+:HL["/images/shape/pattern-2.svg","image"]
+:HL["/images/shape/pattern-3.svg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":20,"slots":{"children":{"name":"services","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"%2Fpublic-relations-services","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"sTedKTf0YfrqMrhHURaH3"}

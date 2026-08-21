@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/ppc-services/layout,_N_T_/ppc-services/page,_N_T_/ppc-services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/ppc-services/__PAGE__",
+    "/ppc-services",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/portfolios/layout,_N_T_/portfolios/[id]/layout,_N_T_/portfolios/[id]/page,_N_T_/portfolios/3"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/portfolios/$d$id/__PAGE__",
+    "/portfolios/$d$id",
+    "/portfolios",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/digital-marketing-services/layout,_N_T_/digital-marketing-services/page,_N_T_/digital-marketing-services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/digital-marketing-services/__PAGE__",
+    "/digital-marketing-services",
+    "/_index",
+    "/_head"
+  ]
+}

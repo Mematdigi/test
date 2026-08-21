@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/it-consulting-company/layout,_N_T_/it-consulting-company/page,_N_T_/it-consulting-company"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/it-consulting-company/__PAGE__",
+    "/it-consulting-company",
+    "/_index",
+    "/_head"
+  ]
+}

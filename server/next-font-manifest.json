@@ -1,0 +1,211 @@
+{
+  "app": {
+    "[project]/src/app/3d-animation-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/MematService/[slug]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/_not-found/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/about-us/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/[id]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/authors/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/categories/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/comments/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/enquiries/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/media/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/new/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/blog/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/login/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/services/[id]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/services/new/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/admin/services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/ar-development-company/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/blog-grid/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/blog-sidebar/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/blogs/[slug]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/blogs/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/contact-us/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/content-marketing-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/custom-web-development/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/digital-marketing-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/e-commerce-marketing-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/e-commerce-website-development/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/email-marketing-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/error/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/faq/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/it-consulting-company/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/login/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/mobile-application-development-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/orm-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/portfolios/[id]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/portfolios/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/ppc-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/pricing-plan/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/public-relations-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/seo-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/services/[id]/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/smo-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/sms-marketing-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/terms-and-conditions/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/video-optimization-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/vr-development-company/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/website-development-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ],
+    "[project]/src/app/whatsapp-marketing-services/page": [
+      "static/media/323f0a8dc997e3e3-s.p.1grzzbjw3kv01.woff2",
+      "static/media/671921b99e4f15ea-s.p.3tkq1nzpnzlvb.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
